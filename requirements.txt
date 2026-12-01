@@ -1,0 +1,9 @@
+- postgresql
+- sqlalchemy
+- psycopg2-binary
+- pandas
+- python-dotenv
+- matplotlib
+- numpy
+- data-profiling
+- jupyter notebook
